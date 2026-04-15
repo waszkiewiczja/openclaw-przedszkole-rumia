@@ -1,0 +1,17 @@
+{
+  "id": "przedszkole-rumia",
+  "name": "Kalkulator opłat przedszkole",
+  "description": "Kalkulator miesięcznych opłat za przedszkole Akademia Mistrzów Zabawy w Rumii",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "defaultHours": {
+        "type": "string",
+        "enum": ["13", "15", "18"],
+        "default": "13",
+        "description": "Domyślne godziny opieki: 13 (do 13:00), 15 (do 15:00), 18 (do 18:00)."
+      }
+    }
+  }
+}
